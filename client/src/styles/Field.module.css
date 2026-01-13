@@ -1,0 +1,109 @@
+.main {
+  margin-top: 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.field {
+  /* max-width: 60%; */
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  /* gap: 2px; */
+}
+
+.cell {
+  padding: 10px;
+  border: 3px solid rgb(0, 49, 65);
+  /* border-radius: 5px; */
+}
+
+.cell:nth-child(1) {
+  border-top: none;
+  border-left: none;
+}
+.cell:nth-child(2) {
+  border-top: none;
+}
+.cell:nth-child(3) {
+  border-top: none;
+  border-right: none;
+}
+.cell:nth-child(4) {
+  border-left: none;
+}
+.cell:nth-child(6) {
+  border-right: none;
+}
+.cell:nth-child(7) {
+  border-bottom: none;
+  border-left: none;
+}
+.cell:nth-child(8) {
+  border-bottom: none;
+}
+.cell:nth-child(9) {
+  border-bottom: none;
+  border-right: none;
+}
+
+.empty {
+  font-size: 5rem;
+  color: rgba(240, 248, 255, 0);
+}
+
+.cross {
+  font-size: 5rem;
+  color: rgb(0, 78, 78);
+}
+.zero {
+  font-size: 5rem;
+  color: rgb(59, 0, 78);
+}
+
+.info .cross {
+  color: rgb(0, 49, 65);
+  font-size: 7rem;
+}
+.info .zero {
+  color: rgb(59, 0, 78);
+  font-size: 6.5rem;
+}
+
+/* .status {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: rgb(0, 49, 65);
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  color: rgb(199, 243, 255);
+  border: none;
+  padding: 5px;
+  padding-right: 20px;
+  font-size: 1.2rem;
+  border-radius: 15px;
+}
+
+.btn:hover {
+  background-color: rgba(0, 109, 98, 0.651);
+}
+
+.ri {
+  background-color: rgba(0, 0, 0, 0);
+  font-size: 2rem;
+} */

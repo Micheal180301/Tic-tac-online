@@ -1,0 +1,50 @@
+.toggleSwitch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+  cursor: pointer;
+}
+
+.toggleSwitchCheckbox {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggleSwitchSlider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgb(0, 49, 65);
+  /* transition: 0.4s; */
+
+  border-radius: 34px;
+}
+
+.toggleSwitchSlider:before {
+  position: absolute;
+  content: '';
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: rgb(255, 255, 255);
+  /* transition: 0.4s; */
+  border-radius: 50%;
+}
+
+.toggleSwitchCheckbox:checked + .toggleSwitchSlider {
+  background-color: rgb(199, 243, 255);
+}
+
+.toggleSwitchCheckbox:checked + .toggleSwitchSlider:before {
+  transform: translateX(26px);
+}
+
+/* .toggleSwitchSlider:hover {
+  opacity: 0.5;
+} */

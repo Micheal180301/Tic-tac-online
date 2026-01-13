@@ -1,0 +1,41 @@
+.status {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  /* color: rgb(0, 49, 65); */
+}
+
+h1.o {
+  color: rgb(59, 0, 78);
+}
+h1.x {
+  color: rgb(0, 78, 78);
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  color: rgb(199, 243, 255);
+  border: none;
+  padding: 5px;
+  padding-right: 20px;
+  font-size: 1.2rem;
+  border-radius: 15px;
+}
+
+.btn:hover {
+  background-color: rgba(0, 109, 98, 0.651);
+}
+
+.ri {
+  background-color: rgba(0, 0, 0, 0);
+  font-size: 2rem;
+}
